@@ -162,6 +162,7 @@
   }
 
   .header-nav-link {
+    position: relative;
     font-weight: 500;
     color: var(--navy-blue);
     padding-top: 24px;
