@@ -115,6 +115,10 @@
       ),
       url(../images/Hero-bg/hero-bg-desktop.png);
   }
+
+  .hero-title {
+    margin-bottom: 48px;
+  }
 }
 
 @media screen and (min-resolution: 192dpi) and (min-width: 1158px) {

@@ -39,7 +39,7 @@
     position: absolute;
 
     top: 24px;
-    right: 16px;
+    right: 24px;
 
     display: flex;
     justify-content: center;
@@ -90,8 +90,8 @@
     display: block;
     font-weight: 700;
     font-size: 36px;
+    /* letter-spacing: 0.02em; */
     line-height: 1.11;
-
     color: var(--navy-blue);
 
     transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
@@ -124,13 +124,22 @@
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
+    font-style: normal;
 
-    transform: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .header-address-tel {
+    color: var(--iris);
+  }
+
+  .header-address-mail {
+    color: var(--slate);
   }
 
   .mobile-menu-address-link:hover,
   .mobile-menu-address-link:focus {
-    color: var(--iris);
+    color: var(--ocean);
   }
   /* /Address */
 
@@ -163,4 +172,10 @@
   }
 
   /* /Social media */
+}
+
+@media screen and (min-width: 768px) {
+  .mobile-menu-overlay {
+    display: none;
+  }
 }
