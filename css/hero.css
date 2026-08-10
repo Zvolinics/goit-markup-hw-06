@@ -28,6 +28,7 @@
     font-weight: 700;
     font-size: 36px;
     line-height: 1.11111;
+    letter-spacing: 0.02em;
     text-align: center;
     color: var(--white);
   }
@@ -82,6 +83,7 @@
 
     font-size: 56px;
     margin-bottom: 36px;
+    letter-spacing: 0.02em;
 
     line-height: 1.07143;
     text-align: center;
@@ -119,6 +121,7 @@
 
   .hero-title {
     margin-bottom: 48px;
+    letter-spacing: 0.02em;
   }
 }
 
